@@ -492,14 +492,6 @@ El driver de MySQL **no hay que descargarlo**: ya viene en `lib/mysql-connector-
 
 ### 9.2 Descargar el proyecto
 
-Cualquiera de estas dos formas:
-
-- **Sin Git:** entrar a https://github.com/tecnossync-crypto/Proyecto-final, pulsar el botón verde **Code > Download ZIP** y descomprimirlo.
-- **Con Git:**
-  ```
-  git clone https://github.com/tecnossync-crypto/Proyecto-final.git
-  ```
-
 ### 9.3 Instalar Java
 
 1. Descargar el instalador del JDK para Windows (archivo `.msi`) e instalarlo con las opciones por defecto.
